@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iykejimbas Global Resources | Expert Tech Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* CSS STYLES */
+        :root {
+            --primary: #0056b3;
+            --secondary: #00d4ff;
+            --dark: #1a1a1a;
+            --light: #f4f7f6;
+            --white: #ffffff;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--dark);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo {
+            color: var(--white);
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            padding: 0 20px;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: var(--white);
+            padding: 0.8rem 2rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background: var(--secondary);
+            color: var(--dark);
+        }
+
+        /* Services Section */
+        .services {
+            padding: 5rem 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            margin-bottom: 3rem;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-card i {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            background: var(--white);
+            padding: 5rem 10%;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-form input, .contact-form textarea {
+            margin-bottom: 1rem;
+            padding: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .contact-container { grid-template-columns: 1fr; }
+            .nav-links { display: none; } /* Simplified for demo */
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">IYKE<span>JIMBAS</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Fast. Reliable. Professional.</h1>
+        <p>Expert Computer Repair and Enterprise Networking Solutions for Iykejimbas Global Resources. We keep your business connected and your hardware optimized.</p>
+        <a href="#contact" class="btn">Get a Quote</a>
+    </section>
+
+    <section class="services" id="services">
+        <div class="section-title">
+            <h2>Our Specialized Services</h2>
+            <p>Quality technical support tailored to your needs</p>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <i class="fas fa-laptop-medical"></i>
+                <h3>Hardware Repair</h3>
+                <p>Laptop screen replacements, motherboard repairs, and component upgrades for all major brands.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-network-wired"></i>
+                <h3>Networking</h3>
+                <p>LAN/WAN setup, Wi-Fi optimization, and secure server configuration for offices and homes.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-shield-virus"></i>
+                <h3>Virus Removal</h3>
+                <p>Advanced malware extraction and security auditing to keep your sensitive data protected.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-database"></i>
+                <h3>Data Recovery</h3>
+                <p>Recovering lost files from damaged hard drives, SSDs, and external storage devices.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Connect With Us</h2>
+                <p>Have a technical emergency? Iykejimbas Global Resources is here to help 24/7.</p>
+                <br>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Tech Avenue, Lagos/PH, Nigeria</p>
+                <p><i class="fas fa-phone"></i> +234 800 000 0000</p>
+                <p><i class="fas fa-envelope"></i> support@iykejimbas.com</p>
+            </div>
+            <form class="contact-form" id="repairForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <select id="serviceType" style="margin-bottom: 1rem; padding: 1rem; border-radius: 5px; border: 1px solid #ccc;">
+                    <option value="repair">Computer Repair</option>
+                    <option value="networking">Networking Setup</option>
+                    <option value="consultation">Consultation</option>
+                </select>
+                <textarea id="message" rows="5" placeholder="Tell us about your technical issue..." required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Iykejimbas Global Resources. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // JAVASCRIPT LOGIC
+        
+        // Update Year Automatically
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Form Handling
+        const form = document.getElementById('repairForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const service = document.getElementById('serviceType').value;
+
+            // Simple Feedback
+            alert(`Thank you, ${name}! Your request for ${service} has been received. Our team will contact you shortly.`);
+            
+            form.reset();
+        });
+
+        // Smooth Scrolling for Navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.background = '#000000';
+            } else {
+                nav.style.background = '#1a1a1a';
+            }
+        });
+    </script>
+</body>
+</html>
